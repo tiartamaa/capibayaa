@@ -1,0 +1,20 @@
+/* Token warna dari variabel FigCraft "Warna Capibaya" */
+:root {
+  --navy-brankas: #1F4E78;
+  --hijau-setor: #22C55E;
+  --kuning-input: #FEF08A;
+  --kartu-putih: #FFFFFF;
+  --teks-utama: #0F172A;
+
+  --mood-senang: #FB923C;
+  --mood-kalem: #4ADE80;
+  --mood-semangat: #FACC15;
+  --mood-cemas-capek: #60A5FA;
+  --mood-gabut: #C084FC;
+  --mood-netral: #F1F5F9;
+
+  --garis: #94A3B8;
+  --radius-kartu: 20px;
+  --radius-pil: 999px;
+  --sentuh-min: 48px;
+}
