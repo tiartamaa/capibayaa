@@ -43,3 +43,4 @@ Mood harian, Checklist, dan Dashboard menyusul (langkah 3-5).
 - Kode ini belum dijalankan atau diuji di sini (tidak ada akses internet untuk `npm install`). Jalankan dulu dan laporkan galat yang muncul.
 - Periksa aturan Firestore di Firebase Rules Playground sebelum dipakai untuk data sungguhan.
 - Cek kuota dan harga Firebase terkini di situs resminya.
+"# capibayaa" 
